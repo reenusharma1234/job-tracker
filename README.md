@@ -36,3 +36,23 @@ php artisan serve
 
 ## Author
 Reenu Sharma
+
+## Screenshots
+
+### Home Page
+![Home page](screenshots/login.png)
+
+### Login Page
+![Login page](screenshots/welcome.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### My Jobs
+![My Jobs](screenshots/jobs.png)
+
+### Add Job
+![Add job form](screenshots/addjob.png)
+
+### Interview Tips
+![Interview Tips](screenshots/tips.png)
